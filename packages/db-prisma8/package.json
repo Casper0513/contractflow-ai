@@ -11,14 +11,14 @@
   },
   "dependencies": {
     "@js-temporal/polyfill": "^0.5.1",
-    "@prisma/orm-postgres": "8.0.0-rc.8",
+    "@prisma/orm-postgres": "8.0.1",
     "dotenv": "^17.4.2"
   },
   "devDependencies": {
     "@types/node": "^26.4.1",
     "prisma": "8.0.0-rc.10",
     "tsup": "^8.5.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
